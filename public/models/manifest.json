@@ -1,0 +1,375 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-12-04T13:24:12.689Z",
+  "replacementGuide": "Replace any sample .glb file in public/models/<category>/<file>.glb with a production CC-BY/CC0 anatomical GLB (such as Z-Anatomy or BodyParts3D) and update assetStatus to \"production-glb\".",
+  "assets": {
+    "human_master": {
+      "id": "human_master",
+      "title": "Full 11-Layer Anatomical Human Body",
+      "category": "human",
+      "path": "/models/human/human_master.glb",
+      "format": "glb",
+      "assetStatus": "sample-sculpted",
+      "license": "HUMANVERSE Procedural Sample (CC0) — Replaceable with Production GLB",
+      "sourceRecommendation": "Z-Anatomy (CC-BY-SA) or BodyParts3D (CC-BY-SA) exported as multi-mesh GLB with matching node names",
+      "meshParts": [
+        "human_skin_shell",
+        "skeleton_cranium",
+        "skeleton_mandible",
+        "skeleton_spine",
+        "skeleton_ribcage",
+        "skeleton_clavicle_left",
+        "skeleton_pelvis",
+        "skeleton_humerus_left",
+        "skeleton_humerus_right",
+        "skeleton_forearm_left",
+        "skeleton_forearm_right",
+        "skeleton_femur_left",
+        "skeleton_femur_right",
+        "skeleton_tibia_left",
+        "skeleton_tibia_right",
+        "muscle_pectorals",
+        "muscle_abdominals",
+        "muscle_biceps_left",
+        "muscle_biceps_right",
+        "muscle_quads_left",
+        "muscle_quads_right",
+        "muscle_calves_left",
+        "muscle_glutes",
+        "organ_brain",
+        "organ_heart",
+        "organ_trachea",
+        "organ_lungs",
+        "organ_diaphragm",
+        "organ_stomach",
+        "organ_liver",
+        "organ_small_intestine",
+        "organ_large_intestine",
+        "organ_kidneys",
+        "organ_ureters",
+        "organ_bladder",
+        "vessel_aorta",
+        "vessel_vena_cava",
+        "nervous_spinal_cord",
+        "nervous_sciatic_left",
+        "endocrine_thyroid",
+        "lymph_spleen",
+        "repro_pelvic_region"
+      ],
+      "defaultScale": 1,
+      "defaultPosition": [
+        0,
+        -0.95,
+        0
+      ],
+      "notes": "Multi-mesh named anatomical GLB ready for drop-in production replacement."
+    },
+    "skeleton_full": {
+      "id": "skeleton_full",
+      "title": "Complete Human Skeleton",
+      "category": "skeleton",
+      "path": "/models/skeleton/skeleton_full.glb",
+      "format": "glb",
+      "assetStatus": "sample-sculpted",
+      "license": "HUMANVERSE Procedural Sample (CC0) — Replaceable with Production GLB",
+      "sourceRecommendation": "Z-Anatomy Skeletal Collection GLB",
+      "meshParts": [
+        "skeleton_cranium",
+        "skeleton_mandible",
+        "skeleton_spine",
+        "skeleton_ribcage",
+        "skeleton_clavicle_left",
+        "skeleton_pelvis",
+        "skeleton_humerus_left",
+        "skeleton_humerus_right",
+        "skeleton_forearm_left",
+        "skeleton_forearm_right",
+        "skeleton_femur_left",
+        "skeleton_femur_right",
+        "skeleton_tibia_left",
+        "skeleton_tibia_right"
+      ],
+      "defaultScale": 1.05,
+      "defaultPosition": [
+        0,
+        -0.95,
+        0
+      ],
+      "notes": "Multi-mesh named anatomical GLB ready for drop-in production replacement."
+    },
+    "muscles_full": {
+      "id": "muscles_full",
+      "title": "Human Muscular System",
+      "category": "muscles",
+      "path": "/models/muscles/muscles_full.glb",
+      "format": "glb",
+      "assetStatus": "sample-sculpted",
+      "license": "HUMANVERSE Procedural Sample (CC0) — Replaceable with Production GLB",
+      "sourceRecommendation": "Z-Anatomy Muscular Layer GLB",
+      "meshParts": [
+        "skeleton_cranium",
+        "skeleton_mandible",
+        "skeleton_spine",
+        "skeleton_ribcage",
+        "skeleton_clavicle_left",
+        "skeleton_pelvis",
+        "skeleton_humerus_left",
+        "skeleton_humerus_right",
+        "skeleton_forearm_left",
+        "skeleton_forearm_right",
+        "skeleton_femur_left",
+        "skeleton_femur_right",
+        "skeleton_tibia_left",
+        "skeleton_tibia_right",
+        "muscle_pectorals",
+        "muscle_abdominals",
+        "muscle_biceps_left",
+        "muscle_biceps_right",
+        "muscle_quads_left",
+        "muscle_quads_right",
+        "muscle_calves_left",
+        "muscle_glutes"
+      ],
+      "defaultScale": 1.05,
+      "defaultPosition": [
+        0,
+        -0.95,
+        0
+      ],
+      "notes": "Multi-mesh named anatomical GLB ready for drop-in production replacement."
+    },
+    "brain_detailed": {
+      "id": "brain_detailed",
+      "title": "3D Cortical & Limbic Brain",
+      "category": "brain",
+      "path": "/models/brain/brain_detailed.glb",
+      "format": "glb",
+      "assetStatus": "sample-sculpted",
+      "license": "HUMANVERSE Procedural Sample (CC0) — Replaceable with Production GLB",
+      "sourceRecommendation": "NIH 3D Print Exchange / Brain Atlas GLB",
+      "meshParts": [
+        "brain_frontal_lobe",
+        "brain_parietal_lobe",
+        "brain_temporal_lobe",
+        "brain_occipital_lobe",
+        "brain_cerebellum",
+        "brain_brainstem"
+      ],
+      "defaultScale": 1,
+      "defaultPosition": [
+        0,
+        0,
+        0
+      ],
+      "notes": "Multi-mesh named anatomical GLB ready for drop-in production replacement."
+    },
+    "heart_detailed": {
+      "id": "heart_detailed",
+      "title": "4-Chambered Human Heart",
+      "category": "heart",
+      "path": "/models/heart/heart_detailed.glb",
+      "format": "glb",
+      "assetStatus": "sample-sculpted",
+      "license": "HUMANVERSE Procedural Sample (CC0) — Replaceable with Production GLB",
+      "sourceRecommendation": "NIH 3D Heart Model / Z-Anatomy Heart GLB",
+      "meshParts": [
+        "heart_left_ventricle",
+        "heart_right_ventricle",
+        "heart_aorta",
+        "heart_pulmonary",
+        "heart_vena_cava"
+      ],
+      "defaultScale": 1,
+      "defaultPosition": [
+        0,
+        0,
+        0
+      ],
+      "notes": "Multi-mesh named anatomical GLB ready for drop-in production replacement."
+    },
+    "respiratory_full": {
+      "id": "respiratory_full",
+      "title": "Respiratory Airways & Lungs",
+      "category": "organs",
+      "path": "/models/organs/respiratory_full.glb",
+      "format": "glb",
+      "assetStatus": "sample-sculpted",
+      "license": "HUMANVERSE Procedural Sample (CC0) — Replaceable with Production GLB",
+      "sourceRecommendation": "BodyParts3D Respiratory GLB",
+      "meshParts": [
+        "organ_trachea",
+        "organ_lungs",
+        "organ_diaphragm"
+      ],
+      "defaultScale": 1,
+      "defaultPosition": [
+        0,
+        0,
+        0
+      ],
+      "notes": "Multi-mesh named anatomical GLB ready for drop-in production replacement."
+    },
+    "digestive_full": {
+      "id": "digestive_full",
+      "title": "Digestive Tract & Accessory Organs",
+      "category": "organs",
+      "path": "/models/organs/digestive_full.glb",
+      "format": "glb",
+      "assetStatus": "sample-sculpted",
+      "license": "HUMANVERSE Procedural Sample (CC0) — Replaceable with Production GLB",
+      "sourceRecommendation": "BodyParts3D Digestive GLB",
+      "meshParts": [
+        "organ_stomach",
+        "organ_liver",
+        "organ_small_intestine",
+        "organ_large_intestine"
+      ],
+      "defaultScale": 1,
+      "defaultPosition": [
+        0,
+        0,
+        0
+      ],
+      "notes": "Multi-mesh named anatomical GLB ready for drop-in production replacement."
+    },
+    "urinary_full": {
+      "id": "urinary_full",
+      "title": "Urinary Filtration System",
+      "category": "organs",
+      "path": "/models/organs/urinary_full.glb",
+      "format": "glb",
+      "assetStatus": "sample-sculpted",
+      "license": "HUMANVERSE Procedural Sample (CC0) — Replaceable with Production GLB",
+      "sourceRecommendation": "BodyParts3D Urinary GLB",
+      "meshParts": [
+        "organ_kidneys",
+        "organ_ureters",
+        "organ_bladder"
+      ],
+      "defaultScale": 1,
+      "defaultPosition": [
+        0,
+        0,
+        0
+      ],
+      "notes": "Multi-mesh named anatomical GLB ready for drop-in production replacement."
+    },
+    "skin_cross_section": {
+      "id": "skin_cross_section",
+      "title": "3D Skin Cross-Section",
+      "category": "organs",
+      "path": "/models/organs/skin_cross_section.glb",
+      "format": "glb",
+      "assetStatus": "sample-sculpted",
+      "license": "HUMANVERSE Procedural Sample (CC0) — Replaceable with Production GLB",
+      "sourceRecommendation": "Open Educational Integumentary GLB",
+      "meshParts": [
+        "skin_epidermis",
+        "skin_dermis",
+        "skin_hypodermis",
+        "skin_hair_follicle",
+        "skin_sweat_gland"
+      ],
+      "defaultScale": 1,
+      "defaultPosition": [
+        0,
+        0,
+        0
+      ],
+      "notes": "Multi-mesh named anatomical GLB ready for drop-in production replacement."
+    },
+    "neuron_detailed": {
+      "id": "neuron_detailed",
+      "title": "Multipolar Neuron & Synapse",
+      "category": "nervous-system",
+      "path": "/models/nervous-system/neuron_detailed.glb",
+      "format": "glb",
+      "assetStatus": "sample-sculpted",
+      "license": "HUMANVERSE Procedural Sample (CC0) — Replaceable with Production GLB",
+      "sourceRecommendation": "Custom Blender Neuron GLB",
+      "meshParts": [
+        "neuron_soma",
+        "neuron_dendrites",
+        "neuron_axon",
+        "neuron_myelin",
+        "neuron_synapse"
+      ],
+      "defaultScale": 0.9,
+      "defaultPosition": [
+        0,
+        0,
+        0
+      ],
+      "notes": "Multi-mesh named anatomical GLB ready for drop-in production replacement."
+    },
+    "blood_vessel_lab": {
+      "id": "blood_vessel_lab",
+      "title": "Vascular Cutaway & Blood Cells",
+      "category": "circulatory-system",
+      "path": "/models/circulatory-system/blood_vessel_lab.glb",
+      "format": "glb",
+      "assetStatus": "sample-sculpted",
+      "license": "HUMANVERSE Procedural Sample (CC0) — Replaceable with Production GLB",
+      "sourceRecommendation": "Custom Blender Vascular Histology GLB",
+      "meshParts": [
+        "vessel_tunica_adventitia",
+        "vessel_tunica_intima",
+        "blood_rbc",
+        "blood_wbc"
+      ],
+      "defaultScale": 0.95,
+      "defaultPosition": [
+        0,
+        0,
+        0
+      ],
+      "notes": "Multi-mesh named anatomical GLB ready for drop-in production replacement."
+    },
+    "cell_eukaryotic": {
+      "id": "cell_eukaryotic",
+      "title": "Human Eukaryotic Cell & Organelles",
+      "category": "cells",
+      "path": "/models/cells/cell_eukaryotic.glb",
+      "format": "glb",
+      "assetStatus": "sample-sculpted",
+      "license": "HUMANVERSE Procedural Sample (CC0) — Replaceable with Production GLB",
+      "sourceRecommendation": "NIH 3D Cellular Organelle GLB",
+      "meshParts": [
+        "cell_membrane",
+        "cell_nucleus",
+        "cell_mitochondria",
+        "cell_golgi",
+        "cell_er"
+      ],
+      "defaultScale": 1,
+      "defaultPosition": [
+        0,
+        0,
+        0
+      ],
+      "notes": "Multi-mesh named anatomical GLB ready for drop-in production replacement."
+    },
+    "dna_helix": {
+      "id": "dna_helix",
+      "title": "DNA Double Helix",
+      "category": "cells",
+      "path": "/models/cells/dna_helix.glb",
+      "format": "glb",
+      "assetStatus": "sample-sculpted",
+      "license": "HUMANVERSE Procedural Sample (CC0) — Replaceable with Production GLB",
+      "sourceRecommendation": "PDB / NIH 3D Molecular DNA GLB",
+      "meshParts": [
+        "dna_backbone_a",
+        "dna_backbone_b",
+        "dna_rungs"
+      ],
+      "defaultScale": 0.95,
+      "defaultPosition": [
+        0,
+        0,
+        0
+      ],
+      "notes": "Multi-mesh named anatomical GLB ready for drop-in production replacement."
+    }
+  }
+}
